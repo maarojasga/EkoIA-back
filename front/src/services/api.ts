@@ -1,7 +1,8 @@
 // src/services/api.ts
 import { fetch } from '@tauri-apps/api/http'; // Si usas tauri, si no, usa el fetch nativo del navegador
 
-const API_URL = 'https://co2-microservice-43561778582.us-central1.run.app';
+// URL base para la API en Vercel (monorepo)
+const API_URL = '/api';
 
 // Tipos para los filtros
 export interface DashboardFilters {
